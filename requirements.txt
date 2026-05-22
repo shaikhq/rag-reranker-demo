@@ -1,0 +1,17 @@
+# Core
+python-dotenv>=1.0.0
+
+# PDF handling
+pypdf>=4.0.0
+reportlab>=4.0.0          # used by scripts/build_sample_pdf.py only
+
+# Embeddings
+sentence-transformers>=3.0.0
+numpy>=1.26.0
+
+# IBM watsonx.ai SDK for the re-ranker
+ibm-watsonx-ai>=1.1.0
+
+# Jupyter
+jupyterlab>=4.0.0
+ipykernel>=6.0.0
